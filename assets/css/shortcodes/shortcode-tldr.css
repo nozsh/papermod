@@ -1,0 +1,24 @@
+/* ref to shortcode-accordion */
+.a-details.tldr {
+  background-color: oklch(from var(--accent) l calc(c * 0.45) h / 10%);
+  overflow: hidden;
+  border: none;
+}
+
+.a-details .tldr-title {
+  display: block;
+  cursor: inherit;
+  color: var(--mark-color);
+  background-color: var(--accent);
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.tldr .a-details-inner {
+  padding: 1rem 1rem 1rem;
+  border: var(--border-uni);
+  border-top: none;
+  border-bottom-left-radius: var(--radius);
+  border-bottom-right-radius: var(--radius);
+  border-color: oklch(from var(--accent) l calc(c * 0.4) h / 15%);
+}
