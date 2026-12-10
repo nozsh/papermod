@@ -5,6 +5,7 @@
     justify-content: center;
     min-height: 320px;
     margin: var(--gap) 0 calc(var(--gap) * 2) 0;
+    border-radius: var(--radius);
 }
 
 .first-entry .entry-header {
