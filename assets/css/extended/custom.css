@@ -208,6 +208,10 @@ mark {
   border-radius: var(--radius);
 }
 
+.footer:has(.fulltext) {
+    padding: 0 var(--gap);
+}
+
 /*------------*/
 
 @keyframes fade-in {
