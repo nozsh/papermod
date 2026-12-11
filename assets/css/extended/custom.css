@@ -78,7 +78,9 @@ body {
 }
 
 .post-content figure > figcaption {
-  /* text-align: center; */
+  color: color-mix(in srgb, var(--primary) 80%, transparent);
+  /*color: var(--secondary);*/
+  text-align: center;
   font-size: 0.875rem;
   margin: 1px 0 16px;
   font-weight: 500;
